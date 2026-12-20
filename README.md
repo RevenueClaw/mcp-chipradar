@@ -1,4 +1,6 @@
 # mcp-chipradar
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-revenueclaw-mcp-chipradar-b4eaa244/badge.svg)](https://www.tensorblock.co/mcp/servers/github-revenueclaw-mcp-chipradar-b4eaa244)
+
 <!-- mcp-name: io.github.RevenueClaw/mcp-chipradar -->
 
 [![RevenueClaw/mcp-chipradar MCP server](https://glama.ai/mcp/servers/RevenueClaw/mcp-chipradar/badges/score.svg)](https://glama.ai/mcp/servers/RevenueClaw/mcp-chipradar)
